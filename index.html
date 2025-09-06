@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Digital portfolio </title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Portfolio</title>
+
+  <style>
+
+    /* ===== CSS RESET ===== */
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      scroll-behavior: smooth;
+
+      font-family: Arial, sans-serif;
+
+    }
+
+    body {
+
+      line-height: 1.6;
+
+      background: #f4f4f9;
+
+      color: #333;
+
+    }
+
+    /* ===== NAVBAR ===== */
+
+    nav {
+
+      position: fixed;
+
+      top: 0;
+
+      width: 100%;
+
+      background: #222;
+
+      color: #fff;
+
+      padding: 15px;
+
+      text-align: center;
+
+      z-index: 1000;
+
+    }
+
+    nav a {
+
+      color: #fff;
+
+      text-decoration: none;
+
+      margin: 0 15px;
+
+      font-weight: bold;
+
+      transition: color 0.3s;
+
+    }
+
+    nav a:hover {
+
+      color: #ff9800;
+
+    }
+
+    /* ===== HERO SECTION ===== */
+
+    header {
+
+      height: 100vh;
+
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://picsum.photos/1600/900') no-repeat center center/cover;
+
+      display: flex;
+
+      flex-direction: column;
+
+      justify-content: center;
+
+      align-items: center;
+
+      text-align: center;
+
+      color: #fff;
+
+      padding: 0 20px;
+
+    }
+
+    header h1 {
+
+      font-size: 3rem;
+
+    }
+
+    header p {
+
+      font-size: 1.5rem;
+
+      margin-top: 10px;
+
+    }
+
+    /* ===== SECTIONS ===== */
+
+    section {
+
+      padding: 60px 20px;
+
+      max-width: 1000px;
+
+      margin: auto;
+
+    }
+
+    h2 {
+
+      text-align: center;
+
+      margin-bottom: 20px;
+
+      font-size: 2rem;
+
+      color: #222;
+
+    }
+
+    p {
+
+      text-align: center;
+
+      margin-bottom: 20px;
+
+    }
+
+    /* ===== PROJECTS ===== */
+
+    .projects {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .project {
+
+      background: #fff;
+
+      padding: 20px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+      transition: transform 0.3s;
+
+    }
+
+    .project:hover {
+
+      transform: translateY(-5px);
+
+    }
+
+    /* ===== CONTACT FORM ===== */
+
+    form {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 10px;
+
+      max-width: 500px;
+
+      margin: auto;
+
+    }
+
+    input, textarea, button {
+
+      padding: 10px;
+
+      border-radius: 5px;
+
+      border: 1px solid #ccc;
+
+      font-size: 1rem;
+
+    }
+
+    button {
+
+      background: #222;
+
+      color: #fff;
+
+      cursor: pointer;
+
+      transition: background 0.3s;
+
+    }
+
+    button:hover {
+
+      background: #ff9800;
+
+    }
+
+    /* ===== FOOTER ===== */
+
+    footer {
+
+      text-align: center;
+
+      padding: 20px;
+
+      background: #222;
+
+      color: #fff;
+
+      margin-top: 40px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+
+    <a href="#home">Home</a>
+
+    <a href="#about">About</a>
+
+    <a href="#projects">Projects</a>
+
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+  <!-- HERO -->
+
+  <header id="home">
+
+    <h1>Hello, I'm <span id="typed"></span></h1>
+
+    <p>Welcome to my digital portfolio</p>
+
+  </header>
+
+  <!-- ABOUT -->
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>I am a passionate web developer skilled in HTML, CSS, and JavaScript. I love creating responsive and modern websites.</p>
+
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+      <div class="project">
+
+        <h3>Project One</h3>
+
+        <p>Description of project one.</p>
+
+      </div>
+
+      <div class="project">
+
+        <h3>Project Two</h3>
+
+        <p>Description of project two.</p>
+
+      </div>
+
+      <div class="project">
+
+        <h3>Project Three</h3>
+
+        <p>Description of project three.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="return submitForm(event)">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send</button>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>© 2025 My Portfolio | Designed by Me</p>
+
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+
+  <script>
+
+    // Typing effect
+
+    const words = ["John Doe", "a Web Developer", "a Designer"];
+
+    let i = 0, j = 0, currentWord = "", isDeleting = false;
+
+    function typeEffect() {
+
+      currentWord = words[i];
+
+      document.getElementById("typed").textContent =
+
+        currentWord.substring(0, j);
+
+      if (!isDeleting && j < currentWord.length) {
+
+        j++;
+
+        setTimeout(typeEffect, 150);
+
+      } else if (isDeleting && j > 0) {
+
+        j--;
+
+        setTimeout(typeEffect, 100);
+
+      } else {
+
+        isDeleting = !isDeleting;
+
+        if (!isDeleting) i = (i + 1) % words.length;
+
+        setTimeout(typeEffect, 700);
+
+      }
+
+    }
+
+    typeEffect();
+
+    // Contact form (fake submission)
+
+    function submitForm(e) {
+
+      e.preventDefault();
+
+      alert("Thank you! Your message has been sent.");
+
+      e.target.reset();
+
+      return false;
+
+    }
+
+  </script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
